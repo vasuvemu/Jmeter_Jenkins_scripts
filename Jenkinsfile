@@ -5,7 +5,7 @@ pipeline {
 H 6 * * *''')
     }
     environment {
-        JMETER = 'C:\\apache-jmeter-5.6.3\\bin\\jmeter.bat'
+        JMETER = 'C:\\apache-jmeter-5.6.3\\apache-jmeter-5.6.3\\bin\\jmeter.bat'
         RESULTS = "C:\\apache-jmeter-5.6.3\\Results\\${env.BUILD_NUMBER}"
     }
     stages {
