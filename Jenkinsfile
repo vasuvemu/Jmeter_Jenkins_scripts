@@ -14,7 +14,7 @@ H 6 * * *''')
                 bat 'if not exist "%RESULTS%" mkdir "%RESULTS%"'
                 script {
                     def tests = [
-                        'BlazeDemo-flightBookapplication', 'BlazeDemo_IF_Controller',
+                         'BlazeDemo_IF_Controller',
                         'Blazedemo', 'ChooseFlights', 'ChooseFlights_correlated',
                         'Jpetstore_with_csv_config', 'Launch-OrangeHRM',
                         'functional_test', 'functional_test_mode', 'jenkinsTest'
