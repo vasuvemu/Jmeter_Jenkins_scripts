@@ -1,9 +1,9 @@
 pipeline {
     agent any
     triggers {
-        cron('''TZ=Asia/Kolkata
-H 6 * * *''')
-    }
+    cron('''TZ=Asia/Kolkata
+30 18 21 12 *''')
+}
     environment {
         JMETER = 'C:\\apache-jmeter-5.6.3\\apache-jmeter-5.6.3\\bin\\jmeter.bat'
         RESULTS = "C:\\apache-jmeter-5.6.3\\Results\\${env.BUILD_NUMBER}"
